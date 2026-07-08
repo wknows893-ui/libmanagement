@@ -1,5 +1,5 @@
 ## LIB-MANAGER
-    It is a library management system that solely made using pydantic.
+    It is a library management system which is solely made using pydantic.
 
 ## FEATURES
     1. Register Member 
